@@ -1,1 +1,1 @@
-Welcome to the Susurrant wiki!
+Welcome to the Susurrant wiki! Please see the [[Roadmap|Roadmap]] for a look at the direction this project is taking.
